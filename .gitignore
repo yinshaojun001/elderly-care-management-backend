@@ -1,6 +1,0 @@
-target/
-.m2/
-.DS_Store
-.idea/
-.vscode/
-*.iml
